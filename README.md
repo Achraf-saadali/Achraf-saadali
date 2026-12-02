@@ -5,7 +5,7 @@
 </h1>
 <div align="center">
 
-> ### 💭 *"Nothing frees you from sacrifice . you sacrifice now or later , Later costs MORE . "*
+> ### 💭 *"True belief requires trust in yourself and using all of what you learned To prevail"*
 > *— A thought to be fathomed*
 
 </div>
