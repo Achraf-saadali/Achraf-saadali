@@ -5,7 +5,7 @@
 </h1>
 <div align="center">
 
-> ### 💭 *"True belief requires trust in yourself and using all of what you learned To prevail"*
+> ### 💭 *"True belief requires trusting in yourself and using all of what you learned To prevail"*
 > *— A thought to be fathomed*
 
 </div>
