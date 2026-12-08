@@ -24,9 +24,7 @@
       Reach Out Through these Links below
       </b>
     </div>
-    <div style="font-size: 12px; color: gray;">
-      Don't click on GitHub — we are already here!
-    </div>
+    
   </div>
 
   <br/>
@@ -36,9 +34,7 @@
   </a>
   &nbsp;&nbsp;
 
-  <a href="https://github.com/Achraf-saadali" target="_blank">
-    <img src="https://skillicons.dev/icons?i=github&perline=1" />
-  </a>
+  
   &nbsp;&nbsp;
 
   <a href="https://www.linkedin.com/in/achraf-saadali-05b927319" target="_blank">
